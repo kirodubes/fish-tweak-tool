@@ -2,6 +2,23 @@
 
 All notable changes to Fish Tweak Tool are documented here. Newest first.
 
+## 2026.12.11 — A Kiro icon of its own
+
+### What Changed
+- The app has its own icon: a white `>_` prompt with a small fish, on a blue disc. It borrowed the `fish` icon before,
+  so the menu showed it as the fish shell.
+  Alacritty-, Fish- and Fastfetch-tweak-tool now share one icon family, also in the Calamares install slideshow.
+
+### Technical Details
+- `Icon=fish-tweak-tool` in the desktop entry and its template `po/fish-tweak-tool.desktop.in`, so `po/make-mo.sh`
+  keeps it. Surfn Kiro (flat disc) and neo-candy (candy line) ship their own version under that name; the app
+  ships the flat Surfn one in hicolor as the fallback for every other icon theme.
+
+### Files Modified
+- `usr/share/applications/fish-tweak-tool.desktop`
+- `po/fish-tweak-tool.desktop.in`
+- `usr/share/icons/hicolor/scalable/apps/fish-tweak-tool.svg` (new)
+
 ## 2026.10.31
 
 ### What Changed
